@@ -1,0 +1,150 @@
+{
+  "cards": [
+    {
+      "item": "10275",
+      "error": "RuntimeError(\"POST getProjectCard.php {'id': 10275}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "10642",
+      "error": "RuntimeError(\"POST getProjectCard.php {'id': 10642}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "31010",
+      "error": "RuntimeError(\"POST getProjectCard.php {'id': 31010}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "31026",
+      "error": "RuntimeError(\"POST getProjectCard.php {'id': 31026}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "37184",
+      "error": "RuntimeError(\"POST getProjectCard.php {'id': 37184}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "37661",
+      "error": "RuntimeError(\"POST getProjectCard.php {'id': 37661}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "48796",
+      "error": "RuntimeError(\"POST getProjectCard.php {'id': 48796}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "49043",
+      "error": "RuntimeError(\"POST getProjectCard.php {'id': 49043}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "50289",
+      "error": "RuntimeError(\"POST getProjectCard.php {'id': 50289}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "50566",
+      "error": "RuntimeError(\"POST getProjectCard.php {'id': 50566}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "51808",
+      "error": "RuntimeError(\"POST getProjectCard.php {'id': 51808}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "55548",
+      "error": "RuntimeError(\"POST getProjectCard.php {'id': 55548}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    }
+  ],
+  "ps": [
+    {
+      "item": "TT0000-99-7849-000",
+      "error": "RuntimeError(\"POST getPSData.php {'psID': 'TT0000-99-7849-000', 'byUIN': 1}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "HG6379-04-0002-000",
+      "error": "RuntimeError(\"POST getPSData.php {'psID': 'HG6379-04-0002-000', 'byUIN': 1}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "HH4222-01-0002-000",
+      "error": "RuntimeError(\"POST getPSData.php {'psID': 'HH4222-01-0002-000', 'byUIN': 1}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "HH7256-06-0001-000",
+      "error": "RuntimeError(\"POST getPSData.php {'psID': 'HH7256-06-0001-000', 'byUIN': 1}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "TT0000-01-0292-000",
+      "error": "RuntimeError(\"POST getPSData.php {'psID': 'TT0000-01-0292-000', 'byUIN': 1}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "GI8032-12-0001-000",
+      "error": "RuntimeError(\"POST getPSData.php {'psID': 'GI8032-12-0001-000', 'byUIN': 1}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "HG4393-10-0001-000",
+      "error": "RuntimeError(\"POST getPSData.php {'psID': 'HG4393-10-0001-000', 'byUIN': 1}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "IH1428-10-0001-000",
+      "error": "RuntimeError(\"POST getPSData.php {'psID': 'IH1428-10-0001-000', 'byUIN': 1}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "IH0558-10-0001-000",
+      "error": "RuntimeError(\"POST getPSData.php {'psID': 'IH0558-10-0001-000', 'byUIN': 1}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "HI3006-14-0002-000",
+      "error": "RuntimeError(\"POST getPSData.php {'psID': 'HI3006-14-0002-000', 'byUIN': 1}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "HI2823-04-0002-000",
+      "error": "RuntimeError(\"POST getPSData.php {'psID': 'HI2823-04-0002-000', 'byUIN': 1}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "HI6396-08-0001-000",
+      "error": "RuntimeError(\"POST getPSData.php {'psID': 'HI6396-08-0001-000', 'byUIN': 1}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "GF5495-99-0001-000",
+      "error": "RuntimeError(\"POST getPSData.php {'psID': 'GF5495-99-0001-000', 'byUIN': 1}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "GF4592-12-0002-000",
+      "error": "RuntimeError(\"POST getPSData.php {'psID': 'GF4592-12-0002-000', 'byUIN': 1}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "HG8587-04-0001-000",
+      "error": "RuntimeError(\"POST getPSData.php {'psID': 'HG8587-04-0001-000', 'byUIN': 1}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "HI9406-01-0001-000",
+      "error": "RuntimeError(\"POST getPSData.php {'psID': 'HI9406-01-0001-000', 'byUIN': 1}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "GF5793-12-0001-000",
+      "error": "RuntimeError(\"POST getPSData.php {'psID': 'GF5793-12-0001-000', 'byUIN': 1}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "GF5594-11-0001-000",
+      "error": "RuntimeError(\"POST getPSData.php {'psID': 'GF5594-11-0001-000', 'byUIN': 1}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "IH3412-10-0001-000",
+      "error": "RuntimeError(\"POST getPSData.php {'psID': 'IH3412-10-0001-000', 'byUIN': 1}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "HH7256-01-0001-000",
+      "error": "RuntimeError(\"POST getPSData.php {'psID': 'HH7256-01-0001-000', 'byUIN': 1}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "IH2544-01-0001-000",
+      "error": "RuntimeError(\"POST getPSData.php {'psID': 'IH2544-01-0001-000', 'byUIN': 1}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "HI8650-11-0001-000",
+      "error": "RuntimeError(\"POST getPSData.php {'psID': 'HI8650-11-0001-000', 'byUIN': 1}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "TT0000-05-0066-000",
+      "error": "RuntimeError(\"POST getPSData.php {'psID': 'TT0000-05-0066-000', 'byUIN': 1}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    },
+    {
+      "item": "HI1180-10-0003-000",
+      "error": "RuntimeError(\"POST getPSData.php {'psID': 'HI1180-10-0003-000', 'byUIN': 1}: HTTPSConnectionPool(host='stroimprosto.mos.ru', port=443): Read timed out. (read timeout=45)\")"
+    }
+  ]
+}
